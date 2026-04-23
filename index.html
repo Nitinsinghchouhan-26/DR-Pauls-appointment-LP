@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Paul's — India's #1 Trichology Clinic | Book Your Diagnosis Appointment</title>
+<meta name="description" content="Ranked #1 by Times of India for 4 consecutive years. Get a 14-point root-cause diagnosis before any treatment. Book your appointment at Salt Lake or Rashbehari clinic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* ═══ RESET & BASE ═══ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: 'DM Sans', -apple-system, sans-serif;
+  color: #1a2a2a;
+  background: #faf7f2;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+input, select { font-family: inherit; }
+
+/* ═══ CSS VARIABLES ═══ */
+:root {
+  --dark: #1a3a3a;
+  --dark-deep: #0d2626;
+  --warm: #faf7f2;
+  --gold: #c9a96e;
+  --gold-hover: #b8943e;
+  --tint: #f0f5f4;
+  --text: #1a2a2a;
+  --text-mid: #555;
+  --text-light: #777;
+  --text-muted: #999;
+  --border: #e8e3da;
+  --red-brand: #e31e24;
+  --max-w: 1080px;
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-body: 'DM Sans', -apple-system, sans-serif;
+}
+
+/* ═══ UTILITY ═══ */
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+.label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+.section-head {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 4.5vw, 42px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+/* ═══ ANIMATIONS ═══ */
+.fade-up {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ═══════════════════════════════════════
+   SECTION 1 — HERO
+   ═══════════════════════════════════════ */
+.hero {
+  background: linear-gradient(165deg, var(--dark-deep) 0%, var(--dark) 40%, #1f4040 100%);
+  color: #faf7f2;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 80% 20%, rgba(201,169,110,0.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero .container {
+  padding-top: clamp(28px, 5vw, 44px);
+  padding-bottom: clamp(48px, 8vw, 72px);
+  position: relative;
+}
+.hero-logo {
+  height: 36px;
+  margin-bottom: 32px;
+  filter: brightness(0) invert(1);
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(201,169,110,0.1);
+  border: 1px solid rgba(201,169,110,0.22);
+  border-radius: 100px;
+  padding: 7px 16px;
+  margin-bottom: 28px;
+  font-size: 12px;
+  color: var(--gold);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(30px, 5.5vw, 52px);
+  font-weight: 400;
+  line-height: 1.15;
+  max-width: 700px;
+  margin-bottom: 22px;
+}
+.hero h1 span { color: var(--gold); }
+.hero-sub {
+  font-size: clamp(15px, 2vw, 18px);
+  line-height: 1.7;
+  color: #a0b5b0;
+  max-width: 580px;
+  margin-bottom: 32px;
+}
+.cta-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 32px;
+  background: var(--gold);
+  color: var(--text);
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+.cta-primary:hover {
+  background: var(--gold-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(201,169,110,0.3);
+}
+.hero-micro {
+  font-size: 13px;
+  color: rgba(160,181,176,0.5);
+  margin-top: 12px;
+}
+.trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 44px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.07);
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #a0b5b0;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+.trust-item .t-icon { font-size: 14px; }
+
+/* ═══════════════════════════════════════
+   SECTION 2 — PROBLEM REFRAME
+   ═══════════════════════════════════════ */
+.reframe { background: var(--warm); padding: clamp(48px,8vw,80px) 0; }
+.stat-card {
+  background: var(--dark);
+  color: #faf7f2;
+  border-radius: 12px;
+  padding: clamp(28px,4vw,40px);
+  margin-bottom: 36px;
+  position: relative;
+  overflow: hidden;
+}
+.stat-card::after {
+  content: '';
+  position: absolute; top: -30px; right: -30px;
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, rgba(201,169,110,0.08) 0%, transparent 70%);
+  pointer-events: none;
+}
+.stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(52px, 9vw, 76px);
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+.stat-text {
+  font-size: clamp(15px, 2vw, 18px);
+  line-height: 1.65;
+  max-width: 560px;
+  margin-bottom: 14px;
+}
+.stat-text strong { color: #fff; }
+.stat-source { font-size: 12px; color: #a0b5b0; }
+.bridge-copy {
+  max-width: 680px;
+  margin-bottom: 16px;
+  font-size: clamp(15px, 1.8vw, 17px);
+  line-height: 1.85;
+  color: var(--text-mid);
+}
+.bridge-copy em { color: var(--text); font-style: italic; }
+.consequence-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 36px;
+}
+.consequence-card {
+  padding: 22px;
+  border-radius: 8px;
+}
+.consequence-card.red { background: #fdf2f2; border-left: 3px solid #c0392b; }
+.consequence-card.gold { background: #fdf8f2; border-left: 3px solid var(--gold); }
+.consequence-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.consequence-card.red .consequence-label { color: #c0392b; }
+.consequence-card.gold .consequence-label { color: var(--gold); }
+.consequence-card p { font-size: 14px; line-height: 1.75; color: var(--text-mid); }
+
+/* ═══════════════════════════════════════
+   SECTION 3 — MECHANISM
+   ═══════════════════════════════════════ */
+.mechanism { background: var(--tint); padding: clamp(48px,8vw,80px) 0; }
+.mechanism .section-sub {
+  font-size: 16px; color: var(--text-light);
+  max-width: 580px; line-height: 1.7;
+  margin-bottom: 44px;
+}
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+  margin-bottom: 32px;
+}
+.step-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 26px 22px;
+  border: 1px solid var(--border);
+  position: relative;
+}
+.step-num {
+  font-family: var(--font-display);
+  font-size: 30px;
+  color: #e8e3da;
+  position: absolute;
+  top: 18px; right: 18px;
+  line-height: 1;
+}
+.step-icon { font-size: 26px; margin-bottom: 14px; }
+.step-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: var(--dark);
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+.step-desc { font-size: 14px; color: var(--text-light); line-height: 1.7; }
+.diff-quote {
+  background: var(--dark);
+  border-radius: 8px;
+  padding: 24px 28px;
+  color: #faf7f2;
+  font-family: var(--font-display);
+  font-size: clamp(15px, 2vw, 19px);
+  line-height: 1.6;
+  font-style: italic;
+  border-left: 3px solid var(--gold);
+}
+
+/* ═══════════════════════════════════════
+   SECTION 4 — PROOF STACK
+   ═══════════════════════════════════════ */
+.proof { background: var(--warm); padding: clamp(48px,8vw,80px) 0; }
+.toi-block { text-align: center; margin-bottom: 44px; }
+.toi-block .section-head { margin-bottom: 6px; }
+.toi-sub { font-size: 16px; color: var(--text-light); }
+
+.warranty-card {
+  background: linear-gradient(135deg, var(--dark), var(--dark-deep));
+  border-radius: 12px;
+  padding: clamp(32px,5vw,48px);
+  color: #faf7f2;
+  text-align: center;
+  margin-bottom: 48px;
+  position: relative;
+  overflow: hidden;
+}
+.warranty-card::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(201,169,110,0.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+.warranty-num {
+  font-family: var(--font-display);
+  font-size: clamp(60px,12vw,88px);
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 4px;
+  position: relative;
+}
+.warranty-label {
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 18px;
+  position: relative;
+}
+.warranty-main {
+  font-family: var(--font-display);
+  font-size: clamp(17px,2.5vw,23px);
+  line-height: 1.5;
+  max-width: 500px;
+  margin: 0 auto 10px;
+  position: relative;
+}
+.warranty-sub {
+  font-size: 14px;
+  color: #a0b5b0;
+  position: relative;
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Treatment strip */
+.treatment-strip {
+  margin-bottom: 48px;
+  padding: 28px;
+  background: var(--tint);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+.treatment-strip .label { color: var(--dark); margin-bottom: 16px; }
+.treatment-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.treatment-tag {
+  padding: 6px 14px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  font-size: 13px;
+  color: var(--text-mid);
+  white-space: nowrap;
+}
+.treatment-strip .strip-note {
+  font-size: 14px;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+/* Before/After gallery */
+.results-label {
+  text-align: center;
+  margin-bottom: 18px;
+}
+.ba-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-bottom: 44px;
+}
+.ba-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.ba-placeholder {
+  aspect-ratio: 16/10;
+  background: linear-gradient(135deg, #e8e3da, #f0ebe3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  color: #bbb;
+}
+.ba-info { padding: 14px 16px; }
+.ba-diag {
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+.ba-result { font-size: 13px; color: var(--text-light); }
+
+/* Video placeholder */
+.video-placeholder {
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: clamp(24px,4vw,36px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 44px;
+}
+.video-frame {
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16/9;
+  background: linear-gradient(135deg, var(--dark), var(--dark-deep));
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.play-btn {
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  background: rgba(201,169,110,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px; color: var(--gold);
+}
+.video-note { font-size: 13px; color: var(--text-muted); text-align: center; }
+
+/* Stats bar */
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+.stat-item { text-align: center; padding: 20px 10px; }
+.stat-item-num {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 4vw, 36px);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.stat-item-num.accent { color: var(--gold); }
+.stat-item-num.dark { color: var(--dark); }
+.stat-item-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* ═══════════════════════════════════════
+   SECTION 5 — DOCTOR CREDIBILITY
+   ═══════════════════════════════════════ */
+.doctor {
+  background: linear-gradient(170deg, var(--dark), var(--dark-deep));
+  color: #faf7f2;
+  padding: clamp(48px,8vw,80px) 0;
+}
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 36px;
+  align-items: center;
+}
+.doctor-photo {
+  aspect-ratio: 3/4;
+  max-width: 340px;
+  background: linear-gradient(135deg, #2a4a4a, var(--dark));
+  border-radius: 12px;
+  border: 1px solid rgba(201,169,110,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: rgba(160,181,176,0.3);
+}
+.doctor-name {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+.doctor-title {
+  font-size: 14px;
+  color: #a0b5b0;
+  margin-bottom: 6px;
+}
+.doctor-cred {
+  font-size: 13px;
+  color: var(--gold);
+  margin-bottom: 22px;
+  font-style: italic;
+}
+.doctor-bio {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #ccc;
+  margin-bottom: 16px;
+}
+.doctor-bio em { color: #faf7f2; font-style: italic; }
+.doctor-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+.doc-badge {
+  padding: 7px 13px;
+  background: rgba(201,169,110,0.08);
+  border: 1px solid rgba(201,169,110,0.15);
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--gold);
+}
+
+/* ═══════════════════════════════════════
+   SECTION 6 — FAQ
+   ═══════════════════════════════════════ */
+.faq { background: var(--warm); padding: clamp(48px,8vw,80px) 0; }
+.faq .container { max-width: 720px; }
+.faq-item { border-bottom: 1px solid var(--border); }
+.faq-q {
+  width: 100%;
+  padding: 18px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-size: clamp(16px, 2.2vw, 19px);
+  color: var(--text);
+  font-weight: 400;
+  line-height: 1.35;
+}
+.faq-icon {
+  font-size: 22px;
+  color: var(--gold);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  line-height: 1;
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-a {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+.faq-item.open .faq-a { max-height: 300px; }
+.faq-a-inner {
+  font-size: 14px;
+  color: var(--text-light);
+  line-height: 1.75;
+  padding-bottom: 20px;
+  padding-right: 36px;
+}
+
+/* ═══════════════════════════════════════
+   SECTION 7 — FINAL CTA + FORM
+   ═══════════════════════════════════════ */
+.final-cta {
+  background: var(--tint);
+  padding: clamp(48px,8vw,80px) 0 clamp(80px,12vw,120px);
+}
+.final-cta .container { max-width: 720px; text-align: center; }
+.final-cta .section-head { margin-bottom: 14px; }
+.final-cta .final-sub {
+  font-size: 16px;
+  color: var(--text-light);
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+.form-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: clamp(24px,4vw,36px);
+  border: 1px solid var(--border);
+  text-align: left;
+  max-width: 500px;
+  margin: 0 auto 28px;
+}
+.form-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 4px;
+}
+.form-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: center;
+  margin-bottom: 22px;
+}
+.form-group { margin-bottom: 14px; }
+.form-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-mid);
+  margin-bottom: 5px;
+}
+.form-input, .form-select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e0d8cc;
+  border-radius: 6px;
+  font-size: 15px;
+  background: var(--warm);
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s;
+}
+.form-input:focus, .form-select:focus { border-color: var(--gold); }
+.form-select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M6 8L1 3h10z' fill='%23999'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; }
+.form-submit {
+  width: 100%;
+  padding: 16px;
+  background: var(--gold);
+  color: var(--text);
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 4px;
+}
+.form-submit:hover { background: var(--gold-hover); }
+.form-privacy {
+  font-size: 12px;
+  color: #bbb;
+  text-align: center;
+  margin-top: 12px;
+  line-height: 1.5;
+}
+.clinic-snippet {
+  padding: 18px 22px;
+  background: #fff;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid var(--border);
+  max-width: 500px;
+  margin: 0 auto;
+}
+.clinic-label {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+.clinic-cities { font-size: 14px; color: var(--text-light); line-height: 1.7; margin-bottom: 6px; }
+.clinic-toll { font-size: 13px; color: var(--gold); font-weight: 500; }
+
+/* ═══ FOOTER ═══ */
+.footer {
+  background: var(--dark);
+  padding: 18px 20px;
+  text-align: center;
+  font-size: 12px;
+  color: rgba(160,181,176,0.3);
+}
+
+/* ═══ STICKY BAR ═══ */
+.sticky-bar {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 0 16px 14px;
+  background: linear-gradient(180deg, transparent 0%, rgba(26,58,58,0.96) 30%);
+  transform: translateY(100%);
+  transition: transform 0.4s ease;
+  pointer-events: none;
+  padding-top: 24px;
+}
+.sticky-bar.show {
+  transform: translateY(0);
+  pointer-events: auto;
+}
+.sticky-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 15px 24px;
+  background: var(--gold);
+  color: var(--text);
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.25);
+  transition: background 0.3s;
+}
+.sticky-btn:hover { background: var(--gold-hover); }
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 640px) {
+  .hero h1 { font-size: 28px; }
+  .hero-sub { font-size: 15px; }
+  .steps-grid { grid-template-columns: 1fr; }
+  .ba-grid { grid-template-columns: 1fr; }
+  .doctor-grid { grid-template-columns: 1fr; }
+  .doctor-photo { max-width: 100%; aspect-ratio: 4/3; }
+  .consequence-grid { grid-template-columns: 1fr; }
+  .stats-bar { grid-template-columns: repeat(2, 1fr); }
+  .treatment-tags { gap: 6px; }
+  .treatment-tag { font-size: 12px; padding: 5px 11px; }
+  .faq-a-inner { padding-right: 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     SECTION 1 — HERO
+     ═══════════════════════════════════════ -->
+<section class="hero">
+  <div class="container">
+    <!-- Logo -->
+    <img src="https://www.drpaulsonline.com/wp-content/uploads/2022/06/logopaul.webp" alt="Dr. Paul's Advanced Hair & Skin Solutions" class="hero-logo fade-up">
+
+    <!-- TOI Badge -->
+    <div class="hero-badge fade-up" style="transition-delay:0.1s">
+      <span>🏆</span>
+      Ranked India's #1 Trichology Clinic — Times of India, 4 Consecutive Years
+    </div>
+
+    <!-- Headline -->
+    <h1 class="fade-up" style="transition-delay:0.2s">
+      Most clinics will quote you a price.<br>
+      <span>We'll give you a diagnosis first.</span>
+    </h1>
+
+    <!-- Sub-headline -->
+    <p class="hero-sub fade-up" style="transition-delay:0.3s">
+      7 out of 10 people who enquire about a hair transplant may not need one. Our 14-point root-cause diagnosis finds out which one you are — so you get the right treatment, not just the expensive one.
+    </p>
+
+    <!-- CTA -->
+    <a href="#book" class="cta-primary fade-up" style="transition-delay:0.4s">
+      Check Next Available Appointment Slot
+    </a>
+    <div class="hero-micro fade-up" style="transition-delay:0.45s">
+      Available at 2 clinics in Kolkata (Salt Lake &amp; Rashbehari) + 17+ centres across India.
+    </div>
+
+    <!-- Trust Strip -->
+    <div class="trust-strip fade-up" style="transition-delay:0.55s">
+      <div class="trust-item"><span class="t-icon">🏆</span> TOI #1 (2022–2025)</div>
+      <div class="trust-item"><span class="t-icon">📜</span> AAA Accredited</div>
+      <div class="trust-item"><span class="t-icon">🧬</span> Since 2007</div>
+      <div class="trust-item"><span class="t-icon">🏥</span> 17+ Clinics Pan-India</div>
+      <div class="trust-item"><span class="t-icon">🛡️</span> 25-Year Warranty</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     SECTION 2 — PROBLEM REFRAME
+     ═══════════════════════════════════════ -->
+<section class="reframe">
+  <div class="container">
+    <div class="label fade-up" style="color:var(--gold)">The truth most people discover too late</div>
+    <h2 class="section-head fade-up">What if you don't actually need a hair transplant?</h2>
+
+    <!-- Stat Card -->
+    <div class="stat-card fade-up">
+      <div class="stat-num">40%</div>
+      <div class="stat-text">
+        of all clinical hair loss cases in India are <strong>telogen effluvium</strong> — a condition caused by stress, nutritional deficiency, or hormonal imbalance. It does <strong>not</strong> require a transplant. It requires a completely different treatment.
+      </div>
+      <div class="stat-source">Source: HAILO Study — India's largest multi-centre hair loss database (24,595 patients)</div>
+    </div>
+
+    <!-- Bridge Copy -->
+    <p class="bridge-copy fade-up">
+      You've probably already searched "hair transplant cost in Kolkata." You've watched comparison videos on YouTube. Maybe someone's already quoted you a per-graft price.
+    </p>
+    <p class="bridge-copy fade-up">
+      But here's a question worth pausing on: <em>has anyone actually checked why your hair is falling out?</em>
+    </p>
+    <p class="bridge-copy fade-up">
+      Because the same symptom — hair falling out — can have six completely different root causes. Androgenetic alopecia. Telogen effluvium. Thyroid imbalance. Iron deficiency. PCOS. Stress-induced shedding. Each one looks similar on the surface. Each one requires a completely different treatment approach.
+    </p>
+    <p class="bridge-copy fade-up">
+      Without a proper diagnosis, any treatment is a guess. And guesses get expensive — in money and in time you can't get back.
+    </p>
+
+    <!-- Consequence Grid -->
+    <div class="consequence-grid fade-up">
+      <div class="consequence-card red">
+        <div class="consequence-label">When the root cause is missed</div>
+        <p>Your hair loss is stress-related or nutritional. But without proper testing, this goes undetected. You spend ₹1.5 lakh+ on a procedure that treats the surface — while the underlying cause continues unchecked. The transplanted hair grows, but the rest keeps thinning.</p>
+      </div>
+      <div class="consequence-card gold">
+        <div class="consequence-label">When treatment is delayed</div>
+        <p>You have early-stage androgenetic alopecia. But without a diagnosis confirming this, you keep trying over-the-counter remedies. Every month of delay means irreversible follicle miniaturisation. The hair you could save today won't respond to treatment next year.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     SECTION 3 — MECHANISM
+     ═══════════════════════════════════════ -->
+<section class="mechanism">
+  <div class="container">
+    <div class="label fade-up" style="color:var(--gold)">Our approach</div>
+    <h2 class="section-head fade-up">The 14-Point Root-Cause Protocol</h2>
+    <p class="section-sub fade-up">Before we recommend anything, we find out what's actually happening. Here's what your first appointment looks like — and why it changes everything.</p>
+
+    <div class="steps-grid">
+      <div class="step-card fade-up">
+        <div class="step-num">01</div>
+        <div class="step-icon">🔬</div>
+        <div class="step-title">Comprehensive Scalp &amp; Hair Diagnosis</div>
+        <p class="step-desc">Trichoscopy imaging, DNA-based hair analysis, blood panel, and hormonal assessment. We examine 14 clinical parameters across four diagnostic layers — because "hair fall" is a symptom, not a diagnosis.</p>
+      </div>
+      <div class="step-card fade-up" style="transition-delay:0.1s">
+        <div class="step-num">02</div>
+        <div class="step-icon">🔍</div>
+        <div class="step-title">Root-Cause Identification</div>
+        <p class="step-desc">Is it androgenetic alopecia? Telogen effluvium? PCOS-related? Thyroid? Iron deficiency? Your treatment should depend on this answer — and at Dr. Paul's, it always does.</p>
+      </div>
+      <div class="step-card fade-up" style="transition-delay:0.2s">
+        <div class="step-num">03</div>
+        <div class="step-icon">📋</div>
+        <div class="step-title">Personalised Treatment Protocol</div>
+        <p class="step-desc">Medical treatment. Surgical restoration. Or an integrated approach. Prescribed based on your specific diagnosis — not a one-size-fits-all package. Some patients walk out knowing they don't need surgery at all.</p>
+      </div>
+      <div class="step-card fade-up" style="transition-delay:0.3s">
+        <div class="step-num">04</div>
+        <div class="step-icon">🛡️</div>
+        <div class="step-title">Doctor-Led Care + 25-Year Warranty</div>
+        <p class="step-desc">Every consultation, every procedure, every follow-up — led by qualified, certified doctors. Not technicians. Not assistants. Doctors. For QHT patients: a 25-year warranty on your results.</p>
+      </div>
+    </div>
+
+    <div class="diff-quote fade-up">
+      "At Dr. Paul's, every step of your treatment — from diagnosis to surgery to follow-up — is led by qualified doctors. That's not an add-on. That's how we've always operated."
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     SECTION 4 — PROOF STACK
+     ═══════════════════════════════════════ -->
+<section class="proof">
+  <div class="container">
+    <!-- TOI -->
+    <div class="toi-block fade-up">
+      <div class="label" style="color:var(--gold)">Why patients trust us</div>
+      <h2 class="section-head">India's #1 Trichology Clinic</h2>
+      <p class="toi-sub">Ranked by Times of India for four consecutive years (2022–2025) based on clinical outcomes, patient care, and treatment innovation.</p>
+    </div>
+
+    <!-- 25-Year Warranty -->
+    <div class="warranty-card fade-up">
+      <div class="warranty-num">25</div>
+      <div class="warranty-label">Year Warranty</div>
+      <p class="warranty-main">The only clinic in India that guarantees your QHT hair transplant results for 25 years.</p>
+      <p class="warranty-sub">We can make this promise because our diagnosis-first approach means we only perform transplants on patients who are genuine candidates. When the foundation is right, the results last.</p>
+    </div>
+
+    <!-- Treatment Strip -->
+    <div class="treatment-strip fade-up">
+      <div class="label">Comprehensive hair solutions under one roof</div>
+      <div class="treatment-tags">
+        <span class="treatment-tag">Painless Hair Transplant</span>
+        <span class="treatment-tag">PRP Therapy</span>
+        <span class="treatment-tag">i-PRF Treatment</span>
+        <span class="treatment-tag">Exosome Therapy</span>
+        <span class="treatment-tag">Meso Treatment</span>
+        <span class="treatment-tag">MesoDetox 20</span>
+        <span class="treatment-tag">PDO Hair Regrowth</span>
+        <span class="treatment-tag">Scalp Micro Pigmentation</span>
+        <span class="treatment-tag">Alopecia Areata Treatment</span>
+        <span class="treatment-tag">Male Hair Loss Treatment</span>
+        <span class="treatment-tag">Female Hair Loss Treatment</span>
+        <span class="treatment-tag">Hair Replacement</span>
+      </div>
+      <p class="strip-note">From advanced surgical restoration to non-invasive medical protocols — diagnosed and delivered by certified doctors. Not every patient needs the same treatment. That's why we offer the full spectrum.</p>
+    </div>
+
+    <!-- Before/After Gallery -->
+    <div class="results-label fade-up">
+      <div class="label" style="color:var(--gold)">Real patients. Real diagnoses. Real results.</div>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-card fade-up">
+        <div class="ba-placeholder">[ Patient 1 — Before / After Photo ]</div>
+        <div class="ba-info">
+          <div class="ba-diag">Telogen Effluvium — Medical Treatment</div>
+          <div class="ba-result">Visible improvement in 90 days. No surgery required.</div>
+        </div>
+      </div>
+      <div class="ba-card fade-up" style="transition-delay:0.08s">
+        <div class="ba-placeholder">[ Patient 2 — Before / After Photo ]</div>
+        <div class="ba-info">
+          <div class="ba-diag">AGA Stage III — QHT Hair Transplant</div>
+          <div class="ba-result">Full natural hairline at 12 months. 25-year warranty.</div>
+        </div>
+      </div>
+      <div class="ba-card fade-up" style="transition-delay:0.16s">
+        <div class="ba-placeholder">[ Patient 3 — Before / After Photo ]</div>
+        <div class="ba-info">
+          <div class="ba-diag">Female Pattern Hair Loss — Clinical Hair Program</div>
+          <div class="ba-result">60% density recovery in 6 months. Non-surgical.</div>
+        </div>
+      </div>
+      <div class="ba-card fade-up" style="transition-delay:0.24s">
+        <div class="ba-placeholder">[ Patient 4 — Before / After Photo ]</div>
+        <div class="ba-info">
+          <div class="ba-diag">AGA Stage IV — QHT + PRP Integrated Protocol</div>
+          <div class="ba-result">Complete restoration at 12 months. 25-year warranty.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video Testimonial -->
+    <div class="video-placeholder fade-up">
+      <div class="video-frame">
+        <div class="play-btn">▶</div>
+      </div>
+      <p class="video-note">[ Patient video testimonial placeholder — replace with real patient story ]</p>
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="stats-bar fade-up">
+      <div class="stat-item">
+        <div class="stat-item-num accent">10,000+</div>
+        <div class="stat-item-label">Hair Transplants</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item-num dark">1.2L+</div>
+        <div class="stat-item-label">Patients Treated</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item-num accent">18+</div>
+        <div class="stat-item-label">Years</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-item-num dark">17+</div>
+        <div class="stat-item-label">Clinics Pan-India</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     SECTION 5 — DOCTOR CREDIBILITY
+     ═══════════════════════════════════════ -->
+<section class="doctor">
+  <div class="container">
+    <div class="doctor-grid fade-up">
+      <!-- Photo -->
+      <div class="doctor-photo">[ Dr. Abhijit Paul — Professional Portrait ]</div>
+
+      <!-- Bio -->
+      <div>
+        <div class="label" style="color:var(--gold)">The doctor behind India's most trusted trichology brand</div>
+        <h2 class="doctor-name">Dr. Abhijit Paul</h2>
+        <div class="doctor-title">Founder &amp; Chief Trichologist, Dr. Paul's Advanced Hair &amp; Skin Solutions</div>
+        <div class="doctor-cred">[ Medical qualifications — degrees, fellowships, certifications to be added ]</div>
+
+        <p class="doctor-bio">
+          Born in Jorhat, Assam into a family of physicians, Dr. Abhijit Paul founded Dr. Paul's in 2007 with a simple conviction — no treatment recommendation without a proper diagnosis first. In a market where hair loss was treated as a one-solution problem, he built a clinic around finding the real cause before prescribing anything.
+        </p>
+        <p class="doctor-bio">
+          Alongside co-founder Dr. Bijay Paul, that single principle grew into 17+ clinics across India and Bangladesh, a team of 45+ specialists, and the Times of India's #1 Trichology Clinic ranking for four consecutive years. Today, Dr. Paul's remains <em>the only clinic in India offering a 25-year warranty on hair transplants</em> — a guarantee that only works when the diagnosis is right.
+        </p>
+
+        <div class="doctor-badges">
+          <span class="doc-badge">🏆 TOI #1 — 4 Consecutive Years</span>
+          <span class="doc-badge">📜 AAA Accredited</span>
+          <span class="doc-badge">🧬 DNA Diagnosis Pioneer</span>
+          <span class="doc-badge">🩺 18+ Years in Trichology</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     SECTION 6 — FAQ
+     ═══════════════════════════════════════ -->
+<section class="faq">
+  <div class="container">
+    <div class="label fade-up" style="color:var(--gold)">Common questions — honest answers</div>
+    <h2 class="section-head fade-up" style="margin-bottom:36px">What patients ask before their first visit</h2>
+
+    <div class="faq-item fade-up">
+      <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        <span>How much does treatment cost?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner">Medical treatment: ₹20,000 to ₹1.5 lakh depending on the protocol. Surgical transplant: ₹60,000 to ₹4.5 lakh depending on graft count. The exact cost depends on your diagnosis — which is why we run the full 14-point assessment first, then give you a transparent cost breakdown before any commitment.</div></div>
+    </div>
+
+    <div class="faq-item fade-up">
+      <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        <span>What if the transplant looks unnatural?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner">Every transplant at Dr. Paul's is designed and performed by qualified surgeons using our QHT technique for natural hairline design. Our AI simulation also shows you a projected result before the procedure — so you see what to expect beforehand.</div></div>
+    </div>
+
+    <div class="faq-item fade-up">
+      <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        <span>I'm not near your Kolkata clinics. Can I still come?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner">We have 17+ clinics across India including Guwahati, Jorhat, and Siliguri. For outstation patients, our team coordinates scheduling, travel logistics, and follow-ups. Many patients complete their journey in 1-2 visits.</div></div>
+    </div>
+
+    <div class="faq-item fade-up">
+      <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        <span>How long before I see results?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner">Medical treatment: visible improvement within 90 days. Hair transplant: initial growth at 3-4 months, full results at 9-12 months. These are honest timelines — we'd rather set accurate expectations and over-deliver.</div></div>
+    </div>
+
+    <div class="faq-item fade-up">
+      <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        <span>Is this only for men?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner">No. Over 40% of clinical hair loss cases in India are female. Our Clinical Hair Program (CHP) is designed specifically for women's hair loss — with female trichologist consultations available.</div></div>
+    </div>
+
+    <div class="faq-item fade-up">
+      <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        <span>What guarantee do you offer?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner">25-year warranty on QHT hair transplant results — no other clinic in India offers this. For medical protocols: if no visible improvement in 90 days, we reassess and adjust at no additional consultation charge.</div></div>
+    </div>
+
+    <div class="faq-item fade-up">
+      <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+        <span>Are there side effects?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a"><div class="faq-a-inner">All treatments are doctor-led and use US-FDA approved equipment. Side effects are discussed transparently during your diagnosis — before you agree to anything. Our Dentapen system makes transplants virtually painless, with most patients back to normal within 3 days.</div></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════
+     SECTION 7 — FINAL CTA + FORM
+     ═══════════════════════════════════════ -->
+<section class="final-cta" id="book">
+  <div class="container">
+    <h2 class="section-head fade-up">The hair you have today is easier to save than the hair you've already lost.</h2>
+    <p class="final-sub fade-up">Every month of delay means fewer options. Book a diagnosis appointment — 15 minutes with a specialist. You'll know exactly what's causing your hair loss and exactly what to do about it.</p>
+
+    <!-- Form -->
+    <div class="form-card fade-up">
+      <div class="form-title">Book Your Diagnosis Appointment</div>
+      <div class="form-subtitle">Check available slots at Salt Lake or Rashbehari clinic.</div>
+
+      <form id="lpForm" onsubmit="return handleFormSubmit(event)">
+        <div class="form-group">
+          <label class="form-label" for="fname">Your Name</label>
+          <input class="form-input" type="text" id="fname" name="name" placeholder="Full name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="fphone">Phone Number</label>
+          <input class="form-input" type="tel" id="fphone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="fclinic">Preferred Clinic</label>
+          <select class="form-select" id="fclinic" name="clinic" required>
+            <option value="" disabled selected>Select your preferred location</option>
+            <option value="Salt Lake">Salt Lake, Kolkata</option>
+            <option value="Rashbehari">Rashbehari, Kolkata</option>
+            <option value="Other">Other — I'll travel to Kolkata</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="fconcern">Hair Concern</label>
+          <select class="form-select" id="fconcern" name="concern" required>
+            <option value="" disabled selected>Select your primary concern</option>
+            <option value="Hair fall / thinning">Hair fall / thinning</option>
+            <option value="Receding hairline">Receding hairline</option>
+            <option value="Hair transplant enquiry">Hair transplant enquiry</option>
+            <option value="Female hair loss">Female hair loss</option>
+            <option value="Alopecia areata">Alopecia areata</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <button class="form-submit" type="submit">Check Available Appointment Slots</button>
+      </form>
+
+      <div class="form-privacy">Your information is 100% confidential. Our clinical team will confirm your appointment within 24 hours.</div>
+    </div>
+
+    <!-- Clinic Snippet -->
+    <div class="clinic-snippet fade-up">
+      <div class="clinic-label">Clinics near you</div>
+      <div class="clinic-cities"><strong>Kolkata:</strong> Salt Lake &amp; Rashbehari &nbsp;·&nbsp; <strong>Pan-India:</strong> Guwahati · Jorhat · Siliguri · and 14+ more</div>
+      <div class="clinic-toll">Toll-Free: 1800 419 8111</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  © 2007–2026 Dr. Paul's Advanced Hair &amp; Skin Solutions Pvt. Ltd. · All rights reserved.
+</footer>
+
+
+<!-- ═══ STICKY BAR ═══ -->
+<div class="sticky-bar" id="stickyBar">
+  <a href="#book" class="sticky-btn">
+    Check Available Appointment Slots
+  </a>
+</div>
+
+
+<!-- ═══════════════════════════════════════
+     SCRIPTS
+     ═══════════════════════════════════════ -->
+<script>
+/* ── Intersection Observer for fade-up animations ── */
+(function(){
+  const observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-up').forEach(function(el){ observer.observe(el); });
+})();
+
+/* ── Sticky bar show/hide ── */
+(function(){
+  var sticky = document.getElementById('stickyBar');
+  var formSection = document.getElementById('book');
+  window.addEventListener('scroll', function(){
+    var scrolled = window.scrollY > 500;
+    var formRect = formSection.getBoundingClientRect();
+    var nearForm = formRect.top < window.innerHeight && formRect.bottom > 0;
+    if(scrolled && !nearForm){
+      sticky.classList.add('show');
+    } else {
+      sticky.classList.remove('show');
+    }
+  });
+})();
+
+/* ── Form submission handler ── */
+/* Replace this with your actual form handler (WordPress plugin, webhook, etc.) */
+function handleFormSubmit(e){
+  e.preventDefault();
+  var form = document.getElementById('lpForm');
+  var data = new FormData(form);
+  var name = data.get('name');
+  var phone = data.get('phone');
+  var clinic = data.get('clinic');
+  var concern = data.get('concern');
+
+  /* ── OPTION A: Send to a webhook / CRM endpoint ── */
+  /* Uncomment and replace URL with your actual endpoint:
+  fetch('https://your-webhook-url.com/submit', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({name, phone, clinic, concern, source: 'landing-page-funnel-2'})
+  }).then(function(){ showThankYou(); }).catch(function(){ alert('Something went wrong. Please call 1800 419 8111.'); });
+  */
+
+  /* ── OPTION B: Placeholder - show thank you (replace with real handler) ── */
+  showThankYou();
+  return false;
+}
+
+function showThankYou(){
+  var card = document.querySelector('.form-card');
+  card.innerHTML = '<div style="text-align:center;padding:40px 20px;">' +
+    '<div style="font-size:48px;margin-bottom:16px;">✓</div>' +
+    '<div style="font-family:var(--font-display);font-size:24px;margin-bottom:10px;">Appointment Request Received</div>' +
+    '<p style="font-size:15px;color:var(--text-light);line-height:1.7;">Our clinical team will confirm your slot within 24 hours. For urgent bookings, call <strong>1800 419 8111</strong> (toll-free).</p>' +
+  '</div>';
+}
+</script>
+
+</body>
+</html>
